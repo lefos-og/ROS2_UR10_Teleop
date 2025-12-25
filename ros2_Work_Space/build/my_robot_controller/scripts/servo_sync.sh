@@ -1,0 +1,1 @@
+/home/lefos/ros2_Work_Space/src/my_robot_controller/scripts/servo_sync.sh

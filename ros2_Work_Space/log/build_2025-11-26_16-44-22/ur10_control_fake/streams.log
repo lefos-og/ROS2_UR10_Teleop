@@ -1,0 +1,20 @@
+[1.381s] Invoking command in '/home/lefos/ros2_Work_Space/src/ur10_control_fake': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_control_fake/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_control_fake build --build-base /home/lefos/ros2_Work_Space/build/ur10_control_fake/build install --record /home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log --single-version-externally-managed install_data
+[1.757s] running egg_info
+[1.786s] writing ../../build/ur10_control_fake/ur10_control_fake.egg-info/PKG-INFO
+[1.787s] writing dependency_links to ../../build/ur10_control_fake/ur10_control_fake.egg-info/dependency_links.txt
+[1.787s] writing requirements to ../../build/ur10_control_fake/ur10_control_fake.egg-info/requires.txt
+[1.788s] writing top-level names to ../../build/ur10_control_fake/ur10_control_fake.egg-info/top_level.txt
+[1.846s] reading manifest file '../../build/ur10_control_fake/ur10_control_fake.egg-info/SOURCES.txt'
+[1.848s] writing manifest file '../../build/ur10_control_fake/ur10_control_fake.egg-info/SOURCES.txt'
+[1.848s] running build
+[1.848s] running build_py
+[1.848s] running install
+[1.856s] running install_lib
+[1.886s] running install_data
+[1.887s] copying config/ur10_ros_control.yaml -> /home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/config
+[1.887s] running install_egg_info
+[1.921s] removing '/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake-0.0.0-py3.12.egg-info' (and everything under it)
+[1.921s] Copying ../../build/ur10_control_fake/ur10_control_fake.egg-info to /home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake-0.0.0-py3.12.egg-info
+[1.922s] running install_scripts
+[2.135s] writing list of installed files to '/home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log'
+[2.180s] Invoked command in '/home/lefos/ros2_Work_Space/src/ur10_control_fake' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_control_fake/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_control_fake build --build-base /home/lefos/ros2_Work_Space/build/ur10_control_fake/build install --record /home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log --single-version-externally-managed install_data

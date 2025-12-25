@@ -1,0 +1,86 @@
+[0.000000] (-) TimerEvent: {}
+[0.001272] (-) JobUnselected: {'identifier': 'ur10_control_fake'}
+[0.001362] (-) JobUnselected: {'identifier': 'ur10_sim_bringup'}
+[0.001499] (-) JobUnselected: {'identifier': 'ur_description'}
+[0.001558] (-) JobUnselected: {'identifier': 'ur_test_move'}
+[0.001618] (my_robot_controller) JobQueued: {'identifier': 'my_robot_controller', 'dependencies': OrderedDict()}
+[0.001679] (my_robot_controller) JobStarted: {'identifier': 'my_robot_controller'}
+[0.099715] (-) TimerEvent: {}
+[0.200138] (-) TimerEvent: {}
+[0.300530] (-) TimerEvent: {}
+[0.401095] (-) TimerEvent: {}
+[0.501943] (-) TimerEvent: {}
+[0.602526] (-) TimerEvent: {}
+[0.703582] (-) TimerEvent: {}
+[0.804199] (-) TimerEvent: {}
+[0.904726] (-) TimerEvent: {}
+[1.005352] (-) TimerEvent: {}
+[1.105863] (-) TimerEvent: {}
+[1.206466] (-) TimerEvent: {}
+[1.307089] (-) TimerEvent: {}
+[1.407612] (-) TimerEvent: {}
+[1.508058] (-) TimerEvent: {}
+[1.608574] (-) TimerEvent: {}
+[1.709254] (-) TimerEvent: {}
+[1.809820] (-) TimerEvent: {}
+[1.910449] (-) TimerEvent: {}
+[2.011046] (-) TimerEvent: {}
+[2.111617] (-) TimerEvent: {}
+[2.212812] (-) TimerEvent: {}
+[2.313824] (-) TimerEvent: {}
+[2.414558] (-) TimerEvent: {}
+[2.515062] (-) TimerEvent: {}
+[2.616290] (-) TimerEvent: {}
+[2.717358] (-) TimerEvent: {}
+[2.817830] (-) TimerEvent: {}
+[2.918365] (-) TimerEvent: {}
+[3.019298] (-) TimerEvent: {}
+[3.119776] (-) TimerEvent: {}
+[3.220252] (-) TimerEvent: {}
+[3.320973] (-) TimerEvent: {}
+[3.421607] (-) TimerEvent: {}
+[3.522627] (-) TimerEvent: {}
+[3.623814] (-) TimerEvent: {}
+[3.724377] (-) TimerEvent: {}
+[3.825336] (-) TimerEvent: {}
+[3.925957] (-) TimerEvent: {}
+[4.026391] (-) TimerEvent: {}
+[4.126991] (-) TimerEvent: {}
+[4.180112] (my_robot_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_robot_controller', 'build', '--build-base', '/home/lefos/ros2_Work_Space/build/my_robot_controller/build', 'install', '--record', '/home/lefos/ros2_Work_Space/build/my_robot_controller/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/lefos/ros2_Work_Space/src/my_robot_controller', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'RMW_FASTRTPS_TRANSPORT_SHM_DISABLE': '1', 'USER': 'lefos', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lefos', 'OLDPWD': '/home/lefos', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2035', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lefos/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lefos', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lefos', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/lefos-VMware-Virtual-Platform:@/tmp/.ICE-unix/1993,unix/lefos-VMware-Virtual-Platform:/tmp/.ICE-unix/1993', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/bc3e9f00_64d6_43e1_ab7e_0fb0aba1b675', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.08KMG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.106', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lefos/install/ur_test_move:/home/lefos/install/ur_description:/home/lefos/install/ur10_sim_bringup:/home/lefos/install/ur10_control_fake:/home/lefos/install/my_robot_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lefos/ros2_Work_Space/build/my_robot_controller', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:/home/lefos/install/ur_test_move/lib/python3.12/site-packages:/home/lefos/install/ur10_sim_bringup/lib/python3.12/site-packages:/home/lefos/install/ur10_control_fake/lib/python3.12/site-packages:/home/lefos/install/my_robot_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lefos/install/ur_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[4.227730] (-) TimerEvent: {}
+[4.328160] (-) TimerEvent: {}
+[4.428820] (-) TimerEvent: {}
+[4.529372] (-) TimerEvent: {}
+[4.630598] (-) TimerEvent: {}
+[4.668075] (my_robot_controller) StdoutLine: {'line': b'running egg_info\n'}
+[4.703396] (my_robot_controller) StdoutLine: {'line': b'writing ../../build/my_robot_controller/my_robot_controller.egg-info/PKG-INFO\n'}
+[4.718895] (my_robot_controller) StdoutLine: {'line': b'writing dependency_links to ../../build/my_robot_controller/my_robot_controller.egg-info/dependency_links.txt\n'}
+[4.719466] (my_robot_controller) StdoutLine: {'line': b'writing entry points to ../../build/my_robot_controller/my_robot_controller.egg-info/entry_points.txt\n'}
+[4.720041] (my_robot_controller) StdoutLine: {'line': b'writing requirements to ../../build/my_robot_controller/my_robot_controller.egg-info/requires.txt\n'}
+[4.720493] (my_robot_controller) StdoutLine: {'line': b'writing top-level names to ../../build/my_robot_controller/my_robot_controller.egg-info/top_level.txt\n'}
+[4.731204] (-) TimerEvent: {}
+[4.794069] (my_robot_controller) StdoutLine: {'line': b"reading manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'\n"}
+[4.811651] (my_robot_controller) StdoutLine: {'line': b"writing manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'\n"}
+[4.812191] (my_robot_controller) StdoutLine: {'line': b'running build\n'}
+[4.812356] (my_robot_controller) StdoutLine: {'line': b'running build_py\n'}
+[4.828867] (my_robot_controller) StdoutLine: {'line': b'running install\n'}
+[4.831751] (-) TimerEvent: {}
+[4.838656] (my_robot_controller) StdoutLine: {'line': b'running install_lib\n'}
+[4.877257] (my_robot_controller) StdoutLine: {'line': b'running install_data\n'}
+[4.879787] (my_robot_controller) StdoutLine: {'line': b'copying launch/ur10_full_servo_teleop.launch.py -> /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/launch\n'}
+[4.889619] (my_robot_controller) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.925423] (my_robot_controller) StdoutLine: {'line': b"removing '/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[4.926137] (my_robot_controller) StdoutLine: {'line': b'Copying ../../build/my_robot_controller/my_robot_controller.egg-info to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info\n'}
+[4.932358] (-) TimerEvent: {}
+[4.946230] (my_robot_controller) StdoutLine: {'line': b'running install_scripts\n'}
+[5.032942] (-) TimerEvent: {}
+[5.133435] (-) TimerEvent: {}
+[5.145863] (my_robot_controller) StdoutLine: {'line': b'Installing ps4_servo_rotations script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller\n'}
+[5.146690] (my_robot_controller) StdoutLine: {'line': b'Installing ps4_servo_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller\n'}
+[5.146994] (my_robot_controller) StdoutLine: {'line': b'Installing ur10_bridge script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller\n'}
+[5.147282] (my_robot_controller) StdoutLine: {'line': b'Installing ur10_go_home script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller\n'}
+[5.147911] (my_robot_controller) StdoutLine: {'line': b"writing list of installed files to '/home/lefos/ros2_Work_Space/build/my_robot_controller/install.log'\n"}
+[5.188774] (my_robot_controller) CommandEnded: {'returncode': 0}
+[5.233982] (-) TimerEvent: {}
+[5.259439] (my_robot_controller) JobEnded: {'identifier': 'my_robot_controller', 'rc': 0}
+[5.261800] (-) EventReactorShutdown: {}

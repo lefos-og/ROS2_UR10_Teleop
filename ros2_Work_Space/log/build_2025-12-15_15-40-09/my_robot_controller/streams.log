@@ -1,0 +1,28 @@
+[2.283s] Invoking command in '/home/lefos/ros2_Work_Space/src/my_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data
+[2.744s] running egg_info
+[2.771s] writing ../../build/my_robot_controller/my_robot_controller.egg-info/PKG-INFO
+[2.772s] writing dependency_links to ../../build/my_robot_controller/my_robot_controller.egg-info/dependency_links.txt
+[2.773s] writing entry points to ../../build/my_robot_controller/my_robot_controller.egg-info/entry_points.txt
+[2.773s] writing requirements to ../../build/my_robot_controller/my_robot_controller.egg-info/requires.txt
+[2.774s] writing top-level names to ../../build/my_robot_controller/my_robot_controller.egg-info/top_level.txt
+[2.832s] reading manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[2.848s] writing manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[2.848s] running build
+[2.848s] running build_py
+[2.870s] copying my_robot_controller/ps4_servo_teleop.py -> /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller
+[2.870s] running install
+[2.880s] running install_lib
+[2.911s] copying /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller/ps4_servo_teleop.py -> /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller
+[2.912s] byte-compiling /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller/ps4_servo_teleop.py to ps4_servo_teleop.cpython-312.pyc
+[2.916s] running install_data
+[2.916s] running install_egg_info
+[2.947s] removing '/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[2.948s] Copying ../../build/my_robot_controller/my_robot_controller.egg-info to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info
+[2.969s] running install_scripts
+[3.163s] Installing ps4_servo_gripper script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[3.163s] Installing ps4_servo_rotations script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[3.164s] Installing ps4_servo_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[3.164s] Installing ur10_bridge script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[3.165s] Installing ur10_go_home script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[3.165s] writing list of installed files to '/home/lefos/ros2_Work_Space/build/my_robot_controller/install.log'
+[3.211s] Invoked command in '/home/lefos/ros2_Work_Space/src/my_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data

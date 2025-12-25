@@ -1,0 +1,53 @@
+[0.000000] (-) TimerEvent: {}
+[0.000570] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.000632] (-) JobUnselected: {'identifier': 'ur10_sim_bringup'}
+[0.000671] (-) JobUnselected: {'identifier': 'ur_description'}
+[0.000708] (-) JobUnselected: {'identifier': 'ur_test_move'}
+[0.000747] (ur10_control_fake) JobQueued: {'identifier': 'ur10_control_fake', 'dependencies': OrderedDict()}
+[0.000790] (ur10_control_fake) JobStarted: {'identifier': 'ur10_control_fake'}
+[0.099442] (-) TimerEvent: {}
+[0.200295] (-) TimerEvent: {}
+[0.301277] (-) TimerEvent: {}
+[0.401971] (-) TimerEvent: {}
+[0.503014] (-) TimerEvent: {}
+[0.603882] (-) TimerEvent: {}
+[0.705342] (-) TimerEvent: {}
+[0.806454] (-) TimerEvent: {}
+[0.907063] (-) TimerEvent: {}
+[1.007719] (-) TimerEvent: {}
+[1.108287] (-) TimerEvent: {}
+[1.209029] (-) TimerEvent: {}
+[1.309697] (-) TimerEvent: {}
+[1.410355] (-) TimerEvent: {}
+[1.450717] (ur10_control_fake) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/ur10_control_fake', 'build', '--build-base', '/home/lefos/ros2_Work_Space/build/ur10_control_fake/build', 'install', '--record', '/home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/lefos/ros2_Work_Space/src/ur10_control_fake', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'lefos', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/lefos', 'OLDPWD': '/home/lefos/ros2_Work_Space', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1856', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/lefos/ros2_Work_Space/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'lefos', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'lefos', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/lefos-VMware-Virtual-Platform:@/tmp/.ICE-unix/1817,unix/lefos-VMware-Virtual-Platform:/tmp/.ICE-unix/1817', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/36772c35_4699_40d6_85e4_3a78030563c1', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.B90TG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.111', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/lefos/ros2_Work_Space/install/ur_test_move:/home/lefos/ros2_Work_Space/install/ur_description:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup:/home/lefos/ros2_Work_Space/install/ur10_control_fake:/home/lefos/ros2_Work_Space/install/my_robot_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/lefos/ros2_Work_Space/build/ur10_control_fake', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/lefos/ros2_Work_Space/build/ur10_control_fake/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages:/home/lefos/ros2_Work_Space/build/ur_test_move:/home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages:/home/lefos/ros2_Work_Space/build/ur10_sim_bringup:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:/home/lefos/ros2_Work_Space/build/ur10_control_fake:/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/lefos/ros2_Work_Space/install/ur_description:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.510497] (-) TimerEvent: {}
+[1.611312] (-) TimerEvent: {}
+[1.712019] (-) TimerEvent: {}
+[1.812736] (-) TimerEvent: {}
+[1.913498] (-) TimerEvent: {}
+[1.937860] (ur10_control_fake) StdoutLine: {'line': b'running egg_info\n'}
+[1.972231] (ur10_control_fake) StdoutLine: {'line': b'writing ../../build/ur10_control_fake/ur10_control_fake.egg-info/PKG-INFO\n'}
+[1.972766] (ur10_control_fake) StdoutLine: {'line': b'writing dependency_links to ../../build/ur10_control_fake/ur10_control_fake.egg-info/dependency_links.txt\n'}
+[1.973253] (ur10_control_fake) StdoutLine: {'line': b'writing requirements to ../../build/ur10_control_fake/ur10_control_fake.egg-info/requires.txt\n'}
+[1.973681] (ur10_control_fake) StdoutLine: {'line': b'writing top-level names to ../../build/ur10_control_fake/ur10_control_fake.egg-info/top_level.txt\n'}
+[2.013730] (-) TimerEvent: {}
+[2.042826] (ur10_control_fake) StdoutLine: {'line': b"reading manifest file '../../build/ur10_control_fake/ur10_control_fake.egg-info/SOURCES.txt'\n"}
+[2.043834] (ur10_control_fake) StdoutLine: {'line': b"writing manifest file '../../build/ur10_control_fake/ur10_control_fake.egg-info/SOURCES.txt'\n"}
+[2.050723] (ur10_control_fake) StdoutLine: {'line': b'running build\n'}
+[2.050874] (ur10_control_fake) StdoutLine: {'line': b'running build_py\n'}
+[2.050956] (ur10_control_fake) StdoutLine: {'line': b'running install\n'}
+[2.058719] (ur10_control_fake) StdoutLine: {'line': b'running install_lib\n'}
+[2.092855] (ur10_control_fake) StdoutLine: {'line': b'running install_data\n'}
+[2.093245] (ur10_control_fake) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.114065] (-) TimerEvent: {}
+[2.132379] (ur10_control_fake) StdoutLine: {'line': b"removing '/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[2.132899] (ur10_control_fake) StdoutLine: {'line': b'Copying ../../build/ur10_control_fake/ur10_control_fake.egg-info to /home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake-0.0.0-py3.12.egg-info\n'}
+[2.134250] (ur10_control_fake) StdoutLine: {'line': b'running install_scripts\n'}
+[2.214261] (-) TimerEvent: {}
+[2.314679] (-) TimerEvent: {}
+[2.415616] (-) TimerEvent: {}
+[2.418874] (ur10_control_fake) StdoutLine: {'line': b"writing list of installed files to '/home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log'\n"}
+[2.497606] (ur10_control_fake) CommandEnded: {'returncode': 0}
+[2.517880] (-) TimerEvent: {}
+[2.522975] (ur10_control_fake) JobEnded: {'identifier': 'ur10_control_fake', 'rc': 0}
+[2.525220] (-) EventReactorShutdown: {}

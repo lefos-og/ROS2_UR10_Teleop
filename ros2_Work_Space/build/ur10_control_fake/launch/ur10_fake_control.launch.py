@@ -1,0 +1,1 @@
+/home/lefos/ros2_Work_Space/src/ur10_control_fake/launch/ur10_fake_control.launch.py

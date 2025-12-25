@@ -1,0 +1,46 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 30
+    use_sim_time: false   # όπως το έχεις
+    # τα υπόλοιπα όπως ήταν
+
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+      publish_rate: 50
+
+    joint_trajectory_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+joint_trajectory_controller:
+  ros__parameters:
+    joints:
+      - shoulder_pan_joint
+      - shoulder_lift_joint
+      - elbow_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - wrist_3_joint
+
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    # Επιτρέπουμε στο τελευταίο point να έχει μη μηδενική ταχύτητα,
+    # απαραίτητο για streaming από MoveIt Servo
+    allow_nonzero_velocity_at_trajectory_endpoint: true
+    allow_nonzero_velocity_at_trajectory_end: true
+
+    constraints:
+      goal_time: 1.0
+      stopped_velocity_tolerance: 0.1
+
+
+    gains:
+      shoulder_pan_joint: { p: 100.0 }
+      shoulder_lift_joint: { p: 100.0 }
+      elbow_joint: { p: 100.0 }
+      wrist_1_joint: { p: 10.0 }
+      wrist_2_joint: { p: 10.0 }
+      wrist_3_joint: { p: 10.0 }

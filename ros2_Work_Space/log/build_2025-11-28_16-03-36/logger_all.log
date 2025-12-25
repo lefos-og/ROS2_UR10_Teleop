@@ -1,0 +1,356 @@
+[0.183s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.183s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x789c4d8a61e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x789c4d8a5fd0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x789c4d8a5fd0>>, mixin_verb=('build',))
+[0.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.249s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lefos/ros2_Work_Space'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore_ament_install'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_pkg']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_pkg'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_meta']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_meta'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ros']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ros'
+[0.296s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Description' with type 'ros.ament_cmake' and name 'ur_description'
+[0.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore_ament_install'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_pkg']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_pkg'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_meta']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_meta'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ros']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ros'
+[0.298s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_controller' with type 'ros.ament_python' and name 'my_robot_controller'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extensions ['ignore', 'ignore_ament_install']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extension 'ignore'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extension 'ignore_ament_install'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extensions ['colcon_pkg']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extension 'colcon_pkg'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extensions ['colcon_meta']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extension 'colcon_meta'
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extensions ['ros']
+[0.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_control_fake) by extension 'ros'
+[0.300s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ur10_control_fake' with type 'ros.ament_python' and name 'ur10_control_fake'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extension 'ignore'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extension 'ignore_ament_install'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extensions ['colcon_pkg']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extension 'colcon_pkg'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extensions ['colcon_meta']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extension 'colcon_meta'
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extensions ['ros']
+[0.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur10_sim_bringup) by extension 'ros'
+[0.301s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ur10_sim_bringup' with type 'ros.ament_python' and name 'ur10_sim_bringup'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extensions ['ignore', 'ignore_ament_install']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extension 'ignore'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extension 'ignore_ament_install'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extensions ['colcon_pkg']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extension 'colcon_pkg'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extensions ['colcon_meta']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extension 'colcon_meta'
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extensions ['ros']
+[0.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_test_move) by extension 'ros'
+[0.302s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ur_test_move' with type 'ros.ament_python' and name 'ur_test_move'
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.302s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.330s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.330s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.335s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/lefos/ros2_Work_Space/install
+[0.335s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/lefos/install
+[0.339s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 374 installed packages in /opt/ros/jazzy
+[0.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.431s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'ur_description' is in: /home/lefos/ros2_Work_Space/install/ur_description, /home/lefos/install/ur_description, /opt/ros/jazzy
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding ur_description
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.432s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_args' from command line to 'None'
+[0.432s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target' from command line to 'None'
+[0.432s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.432s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.432s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.433s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lefos/ros2_Work_Space/build/my_robot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lefos/ros2_Work_Space/install/my_robot_controller', 'merge_install': False, 'path': '/home/lefos/ros2_Work_Space/src/my_robot_controller', 'symlink_install': False, 'test_result_base': None}
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'cmake_args' from command line to 'None'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'cmake_target' from command line to 'None'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'cmake_clean_cache' from command line to 'False'
+[0.433s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'cmake_clean_first' from command line to 'False'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'cmake_force_configure' from command line to 'False'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'ament_cmake_args' from command line to 'None'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'catkin_cmake_args' from command line to 'None'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_control_fake' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.434s] DEBUG:colcon.colcon_core.verb:Building package 'ur10_control_fake' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lefos/ros2_Work_Space/build/ur10_control_fake', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lefos/ros2_Work_Space/install/ur10_control_fake', 'merge_install': False, 'path': '/home/lefos/ros2_Work_Space/src/ur10_control_fake', 'symlink_install': False, 'test_result_base': None}
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'cmake_args' from command line to 'None'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'cmake_target' from command line to 'None'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.434s] Level 5:colcon.colcon_core.verb:set package 'ur10_sim_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.434s] DEBUG:colcon.colcon_core.verb:Building package 'ur10_sim_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lefos/ros2_Work_Space/build/ur10_sim_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup', 'merge_install': False, 'path': '/home/lefos/ros2_Work_Space/src/ur10_sim_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_args' from command line to 'None'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target' from command line to 'None'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.435s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.435s] DEBUG:colcon.colcon_core.verb:Building package 'ur_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lefos/ros2_Work_Space/build/ur_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lefos/ros2_Work_Space/install/ur_description', 'merge_install': False, 'path': '/home/lefos/ros2_Work_Space/src/Universal_Robots_ROS2_Description', 'symlink_install': False, 'test_result_base': None}
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'cmake_args' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'cmake_target' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'cmake_clean_cache' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'cmake_clean_first' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'cmake_force_configure' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'ament_cmake_args' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'catkin_cmake_args' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'ur_test_move' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.436s] DEBUG:colcon.colcon_core.verb:Building package 'ur_test_move' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lefos/ros2_Work_Space/build/ur_test_move', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lefos/ros2_Work_Space/install/ur_test_move', 'merge_install': False, 'path': '/home/lefos/ros2_Work_Space/src/ur_test_move', 'symlink_install': False, 'test_result_base': None}
+[0.436s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.438s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.439s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lefos/ros2_Work_Space/src/my_robot_controller' with build type 'ament_python'
+[0.439s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'ament_prefix_path')
+[0.443s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.ps1'
+[0.444s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.dsv'
+[0.445s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/hook/ament_prefix_path.sh'
+[0.446s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.446s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.453s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lefos/ros2_Work_Space/src/ur10_control_fake' with build type 'ament_python'
+[0.453s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur10_control_fake', 'ament_prefix_path')
+[0.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/hook/ament_prefix_path.ps1'
+[0.455s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/hook/ament_prefix_path.dsv'
+[0.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/hook/ament_prefix_path.sh'
+[0.457s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.457s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.465s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lefos/ros2_Work_Space/src/ur10_sim_bringup' with build type 'ament_python'
+[0.465s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur10_sim_bringup', 'ament_prefix_path')
+[0.465s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/hook/ament_prefix_path.ps1'
+[0.466s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/hook/ament_prefix_path.dsv'
+[0.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/hook/ament_prefix_path.sh'
+[0.468s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.468s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.475s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lefos/ros2_Work_Space/src/Universal_Robots_ROS2_Description' with build type 'ament_cmake'
+[0.476s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lefos/ros2_Work_Space/src/Universal_Robots_ROS2_Description'
+[0.476s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.476s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.484s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lefos/ros2_Work_Space/src/ur_test_move' with build type 'ament_python'
+[0.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_test_move', 'ament_prefix_path')
+[0.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/hook/ament_prefix_path.ps1'
+[0.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/hook/ament_prefix_path.dsv'
+[0.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/hook/ament_prefix_path.sh'
+[0.489s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.490s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.869s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lefos/ros2_Work_Space/src/my_robot_controller'
+[0.869s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.869s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.230s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lefos/ros2_Work_Space/src/ur10_control_fake'
+[1.230s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.230s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.543s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lefos/ros2_Work_Space/src/ur10_sim_bringup'
+[1.543s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.543s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.557s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lefos/ros2_Work_Space/install/ur_test_move:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup:/home/lefos/ros2_Work_Space/install/ur10_control_fake:/home/lefos/ros2_Work_Space/install/my_robot_controller:/home/lefos/install/ur_test_move:/home/lefos/install/ur10_sim_bringup:/home/lefos/install/ur10_control_fake:/home/lefos/install/my_robot_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lefos/ros2_Work_Space/build/ur_description -- -j8 -l8
+[1.881s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lefos/ros2_Work_Space/src/ur_test_move'
+[1.881s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.881s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.953s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lefos/ros2_Work_Space/install/ur_test_move:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup:/home/lefos/ros2_Work_Space/install/ur10_control_fake:/home/lefos/ros2_Work_Space/install/my_robot_controller:/home/lefos/install/ur_test_move:/home/lefos/install/ur10_sim_bringup:/home/lefos/install/ur10_control_fake:/home/lefos/install/my_robot_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lefos/ros2_Work_Space/build/ur_description -- -j8 -l8
+[1.985s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lefos/ros2_Work_Space/install/ur_test_move:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup:/home/lefos/ros2_Work_Space/install/ur10_control_fake:/home/lefos/ros2_Work_Space/install/my_robot_controller:/home/lefos/install/ur_test_move:/home/lefos/install/ur10_sim_bringup:/home/lefos/install/ur10_control_fake:/home/lefos/install/my_robot_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lefos/ros2_Work_Space/build/ur_description
+[2.483s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[2.485s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lefos/ros2_Work_Space/install/ur_test_move:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup:/home/lefos/ros2_Work_Space/install/ur10_control_fake:/home/lefos/ros2_Work_Space/install/my_robot_controller:/home/lefos/install/ur_test_move:/home/lefos/install/ur10_sim_bringup:/home/lefos/install/ur10_control_fake:/home/lefos/install/my_robot_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lefos/ros2_Work_Space/build/ur_description
+[2.488s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description' for CMake module files
+[2.489s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description' for CMake config files
+[2.493s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[2.494s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[2.495s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[2.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/bin'
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/lib/pkgconfig/ur_description.pc'
+[2.498s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/lib/python3.12/site-packages'
+[2.498s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/bin'
+[2.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.ps1'
+[2.500s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.dsv'
+[2.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.sh'
+[2.503s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.bash'
+[2.504s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.zsh'
+[2.505s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lefos/ros2_Work_Space/install/ur_description/share/colcon-core/packages/ur_description)
+[2.507s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[2.507s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description' for CMake module files
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description' for CMake config files
+[2.513s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[2.513s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[2.514s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[2.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/bin'
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/lib/pkgconfig/ur_description.pc'
+[2.517s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/lib/python3.12/site-packages'
+[2.517s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_description/bin'
+[2.518s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.ps1'
+[2.519s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.dsv'
+[2.521s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.sh'
+[2.522s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.bash'
+[2.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_description/share/ur_description/package.zsh'
+[2.524s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lefos/ros2_Work_Space/install/ur_description/share/colcon-core/packages/ur_description)
+[3.061s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/build/ur10_sim_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build
+[3.074s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/src/ur10_control_fake': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_control_fake/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_control_fake build --build-base /home/lefos/ros2_Work_Space/build/ur10_control_fake/build install --record /home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log --single-version-externally-managed install_data
+[3.086s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/build/ur_test_move': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur_test_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lefos/ros2_Work_Space/build/ur_test_move/build
+[3.090s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/src/my_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data
+[4.025s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/build/ur10_sim_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build
+[4.027s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/src/ur10_sim_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_sim_bringup build --build-base /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build install --record /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/install.log --single-version-externally-managed install_data --force
+[4.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/build/ur_test_move' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur_test_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lefos/ros2_Work_Space/build/ur_test_move/build
+[4.050s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lefos/ros2_Work_Space/src/ur_test_move': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur_test_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur_test_move build --build-base /home/lefos/ros2_Work_Space/build/ur_test_move/build install --record /home/lefos/ros2_Work_Space/build/ur_test_move/install.log --single-version-externally-managed install_data --force
+[4.059s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/my_robot_controller' for CMake module files
+[4.061s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/src/my_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data
+[4.062s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/my_robot_controller' for CMake config files
+[4.063s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/my_robot_controller/lib'
+[4.063s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/my_robot_controller/bin'
+[4.063s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/pkgconfig/my_robot_controller.pc'
+[4.064s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages'
+[4.064s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'pythonpath')
+[4.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.ps1'
+[4.065s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.dsv'
+[4.066s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/hook/pythonpath.sh'
+[4.068s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/my_robot_controller/bin'
+[4.068s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_controller)
+[4.068s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/package.ps1'
+[4.070s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/package.dsv'
+[4.071s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/package.sh'
+[4.072s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/package.bash'
+[4.074s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/package.zsh'
+[4.075s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lefos/ros2_Work_Space/install/my_robot_controller/share/colcon-core/packages/my_robot_controller)
+[4.106s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_control_fake' for CMake module files
+[4.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/src/ur10_control_fake' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_control_fake/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_control_fake build --build-base /home/lefos/ros2_Work_Space/build/ur10_control_fake/build install --record /home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log --single-version-externally-managed install_data
+[4.107s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_control_fake' for CMake config files
+[4.108s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib'
+[4.108s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_control_fake/bin'
+[4.108s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/pkgconfig/ur10_control_fake.pc'
+[4.109s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages'
+[4.109s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur10_control_fake', 'pythonpath')
+[4.109s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/hook/pythonpath.ps1'
+[4.110s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/hook/pythonpath.dsv'
+[4.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/hook/pythonpath.sh'
+[4.112s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_control_fake/bin'
+[4.113s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur10_control_fake)
+[4.113s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/package.ps1'
+[4.114s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/package.dsv'
+[4.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/package.sh'
+[4.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/package.bash'
+[4.117s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/package.zsh'
+[4.118s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lefos/ros2_Work_Space/install/ur10_control_fake/share/colcon-core/packages/ur10_control_fake)
+[4.905s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_test_move' for CMake module files
+[4.905s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/src/ur_test_move' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur_test_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur_test_move build --build-base /home/lefos/ros2_Work_Space/build/ur_test_move/build install --record /home/lefos/ros2_Work_Space/build/ur_test_move/install.log --single-version-externally-managed install_data --force
+[4.906s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_test_move' for CMake config files
+[4.907s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_test_move/lib'
+[4.907s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_test_move/bin'
+[4.907s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_test_move/lib/pkgconfig/ur_test_move.pc'
+[4.907s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages'
+[4.907s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_test_move', 'pythonpath')
+[4.908s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/hook/pythonpath.ps1'
+[4.908s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/hook/pythonpath.dsv'
+[4.909s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/hook/pythonpath.sh'
+[4.910s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur_test_move/bin'
+[4.911s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_test_move)
+[4.911s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/package.ps1'
+[4.912s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/package.dsv'
+[4.912s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/package.sh'
+[4.913s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/package.bash'
+[4.913s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move/package.zsh'
+[4.914s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lefos/ros2_Work_Space/install/ur_test_move/share/colcon-core/packages/ur_test_move)
+[4.916s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup' for CMake module files
+[4.916s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lefos/ros2_Work_Space/src/ur10_sim_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_sim_bringup build --build-base /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build install --record /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/install.log --single-version-externally-managed install_data --force
+[4.917s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup' for CMake config files
+[4.918s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib'
+[4.918s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/bin'
+[4.918s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/pkgconfig/ur10_sim_bringup.pc'
+[4.918s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages'
+[4.919s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur10_sim_bringup', 'pythonpath')
+[4.919s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/hook/pythonpath.ps1'
+[4.920s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/hook/pythonpath.dsv'
+[4.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/hook/pythonpath.sh'
+[4.922s] Level 1:colcon.colcon_core.environment:checking '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/bin'
+[4.922s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur10_sim_bringup)
+[4.922s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/package.ps1'
+[4.923s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/package.dsv'
+[4.924s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/package.sh'
+[4.924s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/package.bash'
+[4.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/package.zsh'
+[4.925s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/colcon-core/packages/ur10_sim_bringup)
+[4.926s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.926s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.926s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.926s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.934s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.934s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.934s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.967s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.968s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lefos/ros2_Work_Space/install/local_setup.ps1'
+[4.969s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lefos/ros2_Work_Space/install/_local_setup_util_ps1.py'
+[4.971s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lefos/ros2_Work_Space/install/setup.ps1'
+[4.973s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lefos/ros2_Work_Space/install/local_setup.sh'
+[4.974s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lefos/ros2_Work_Space/install/_local_setup_util_sh.py'
+[4.975s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lefos/ros2_Work_Space/install/setup.sh'
+[4.977s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lefos/ros2_Work_Space/install/local_setup.bash'
+[4.978s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lefos/ros2_Work_Space/install/setup.bash'
+[4.980s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lefos/ros2_Work_Space/install/local_setup.zsh'
+[4.981s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lefos/ros2_Work_Space/install/setup.zsh'

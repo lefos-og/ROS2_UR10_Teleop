@@ -1,0 +1,26 @@
+[1.613s] Invoking command in '/home/lefos/ros2_Work_Space/src/my_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data
+[2.071s] running egg_info
+[2.099s] writing ../../build/my_robot_controller/my_robot_controller.egg-info/PKG-INFO
+[2.100s] writing dependency_links to ../../build/my_robot_controller/my_robot_controller.egg-info/dependency_links.txt
+[2.101s] writing entry points to ../../build/my_robot_controller/my_robot_controller.egg-info/entry_points.txt
+[2.101s] writing requirements to ../../build/my_robot_controller/my_robot_controller.egg-info/requires.txt
+[2.102s] writing top-level names to ../../build/my_robot_controller/my_robot_controller.egg-info/top_level.txt
+[2.159s] reading manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[2.161s] writing manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[2.161s] running build
+[2.161s] running build_py
+[2.162s] running install
+[2.171s] running install_lib
+[2.203s] running install_data
+[2.203s] copying config/ur10_servo.yaml -> /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/config
+[2.203s] running install_egg_info
+[2.235s] removing '/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[2.235s] Copying ../../build/my_robot_controller/my_robot_controller.egg-info to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info
+[2.236s] running install_scripts
+[2.457s] Installing ps4_joint_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.457s] Installing ps4_servo_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.457s] Installing ps4_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.458s] Installing ur10_bridge script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.458s] Installing ur10_go_home script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.459s] writing list of installed files to '/home/lefos/ros2_Work_Space/build/my_robot_controller/install.log'
+[2.503s] Invoked command in '/home/lefos/ros2_Work_Space/src/my_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data

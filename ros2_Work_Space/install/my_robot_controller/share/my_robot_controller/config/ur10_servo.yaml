@@ -1,0 +1,51 @@
+servo_node:
+  ros__parameters:
+    use_sim_time: false
+
+    # --------- Ποιο group / frames ---------- #
+    moveit_servo.move_group_name: "ur_manipulator"
+    moveit_servo.planning_frame: "base_link"
+    moveit_servo.ee_frame_name: "gripper_tcp_link"
+
+
+    # --------- ΕΙΣΟΔΟΣ: PS4 → TWIST --------- #
+    moveit_servo.cartesian_command_in_topic: "/delta_twist_cmds"
+    moveit_servo.command_in_type: "speed_units"
+
+    # --------- ΕΞΟΔΟΣ: JointTrajectory --------- #
+    moveit_servo.command_out_topic: "/joint_trajectory_controller/joint_trajectory"
+    moveit_servo.command_out_type: "trajectory_msgs/JointTrajectory"
+
+    # Από πού διαβάζει joints
+    moveit_servo.joint_topic: "/joint_states"
+
+    # --------- Scales / ρυθμίσεις ταχύτητας ---------- #
+    moveit_servo.update_rate: 50.0
+    moveit_servo.publish_period: 0.02   # 
+
+    # προαιρετικά λίγο πιο “γρήγορο” φιλτράρισμα (μικρό smoothing)
+    moveit_servo.low_pass_filter_coeff: 5.0
+    #----------------------------------------------------------
+    # Smoothing
+    moveit_servo.low_latency_mode: true     # <-- ΣΗΜΑΝΤΙΚΟ
+    moveit_servo.incoming_command_timeout: 0.2
+
+    # Προσωρινά χωρίς collision checks για να μειώσουμε CPU:
+    moveit_servo.check_collisions: false
+    moveit_servo.collision_check_rate: 10.0
+
+    moveit_servo.scale.linear: 0.2
+    moveit_servo.scale.rotational: 0.4
+    moveit_servo.scale.joint: 0.5
+
+    moveit_servo.allow_pose_updates: true
+    moveit_servo.use_gazebo: false
+
+    # ---------------- KINEMATICS (IK) ----------------
+    robot_description_kinematics:
+      ur_manipulator:
+        kinematics_solver: kdl_kinematics_plugin/KDLKinematicsPlugin
+        kinematics_solver_timeout: 0.005
+        kinematics_solver_attempts: 3
+        kinematics_solver_search_resolution: 0.005
+        position_only_ik: false

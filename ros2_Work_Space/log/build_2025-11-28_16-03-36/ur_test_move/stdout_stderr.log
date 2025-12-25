@@ -1,0 +1,32 @@
+running develop
+Removing /home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages/ur-test-move.egg-link (link to .)
+running egg_info
+writing ../../build/ur_test_move/ur_test_move.egg-info/PKG-INFO
+writing dependency_links to ../../build/ur_test_move/ur_test_move.egg-info/dependency_links.txt
+writing entry points to ../../build/ur_test_move/ur_test_move.egg-info/entry_points.txt
+writing requirements to ../../build/ur_test_move/ur_test_move.egg-info/requires.txt
+writing top-level names to ../../build/ur_test_move/ur_test_move.egg-info/top_level.txt
+reading manifest file '../../build/ur_test_move/ur_test_move.egg-info/SOURCES.txt'
+writing manifest file '../../build/ur_test_move/ur_test_move.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lefos/ros2_Work_Space/build/ur_test_move/build
+creating /home/lefos/ros2_Work_Space/build/ur_test_move/build/lib
+creating /home/lefos/ros2_Work_Space/build/ur_test_move/build/lib/ur_test_move
+copying ur_test_move/simple_move.py -> /home/lefos/ros2_Work_Space/build/ur_test_move/build/lib/ur_test_move
+copying ur_test_move/__init__.py -> /home/lefos/ros2_Work_Space/build/ur_test_move/build/lib/ur_test_move
+running install
+running install_lib
+creating /home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages/ur_test_move
+copying /home/lefos/ros2_Work_Space/build/ur_test_move/build/lib/ur_test_move/simple_move.py -> /home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages/ur_test_move
+copying /home/lefos/ros2_Work_Space/build/ur_test_move/build/lib/ur_test_move/__init__.py -> /home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages/ur_test_move
+byte-compiling /home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages/ur_test_move/simple_move.py to simple_move.cpython-312.pyc
+byte-compiling /home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages/ur_test_move/__init__.py to __init__.cpython-312.pyc
+running install_data
+copying resource/ur_test_move -> /home/lefos/ros2_Work_Space/install/ur_test_move/share/ament_index/resource_index/packages
+copying package.xml -> /home/lefos/ros2_Work_Space/install/ur_test_move/share/ur_test_move
+running install_egg_info
+Copying ../../build/ur_test_move/ur_test_move.egg-info to /home/lefos/ros2_Work_Space/install/ur_test_move/lib/python3.12/site-packages/ur_test_move-0.0.0-py3.12.egg-info
+running install_scripts
+Installing simple_move script to /home/lefos/ros2_Work_Space/install/ur_test_move/lib/ur_test_move
+writing list of installed files to '/home/lefos/ros2_Work_Space/build/ur_test_move/install.log'

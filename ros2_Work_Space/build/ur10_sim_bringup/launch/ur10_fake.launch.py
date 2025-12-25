@@ -1,0 +1,1 @@
+/home/lefos/ros2_Work_Space/src/ur10_sim_bringup/launch/ur10_fake.launch.py

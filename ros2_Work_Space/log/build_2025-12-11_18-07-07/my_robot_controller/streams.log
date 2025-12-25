@@ -1,0 +1,34 @@
+[1.424s] Invoking command in '/home/lefos/ros2_Work_Space/src/my_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data
+[1.821s] running egg_info
+[1.850s] writing ../../build/my_robot_controller/my_robot_controller.egg-info/PKG-INFO
+[1.851s] writing dependency_links to ../../build/my_robot_controller/my_robot_controller.egg-info/dependency_links.txt
+[1.851s] writing entry points to ../../build/my_robot_controller/my_robot_controller.egg-info/entry_points.txt
+[1.851s] writing requirements to ../../build/my_robot_controller/my_robot_controller.egg-info/requires.txt
+[1.851s] writing top-level names to ../../build/my_robot_controller/my_robot_controller.egg-info/top_level.txt
+[1.908s] reading manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[1.909s] writing manifest file '../../build/my_robot_controller/my_robot_controller.egg-info/SOURCES.txt'
+[1.910s] running build
+[1.910s] running build_py
+[1.911s] copying my_robot_controller/ps4_servo_rotations.py -> /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller
+[1.911s] copying my_robot_controller/ps4_servo_teleop.py -> /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller
+[1.911s] copying my_robot_controller/ps4_servo_gripper.py -> /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller
+[1.912s] running install
+[1.922s] running install_lib
+[1.957s] copying /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller/ps4_servo_rotations.py -> /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller
+[1.957s] copying /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller/ps4_servo_teleop.py -> /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller
+[1.958s] copying /home/lefos/ros2_Work_Space/build/my_robot_controller/build/lib/my_robot_controller/ps4_servo_gripper.py -> /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller
+[1.959s] byte-compiling /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller/ps4_servo_rotations.py to ps4_servo_rotations.cpython-312.pyc
+[1.961s] byte-compiling /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller/ps4_servo_teleop.py to ps4_servo_teleop.cpython-312.pyc
+[1.963s] byte-compiling /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller/ps4_servo_gripper.py to ps4_servo_gripper.cpython-312.pyc
+[1.965s] running install_data
+[1.965s] running install_egg_info
+[1.996s] removing '/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[1.997s] Copying ../../build/my_robot_controller/my_robot_controller.egg-info to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my_robot_controller-0.0.0-py3.12.egg-info
+[1.998s] running install_scripts
+[2.194s] Installing ps4_servo_gripper script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.194s] Installing ps4_servo_rotations script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.195s] Installing ps4_servo_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.195s] Installing ur10_bridge script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.196s] Installing ur10_go_home script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.196s] writing list of installed files to '/home/lefos/ros2_Work_Space/build/my_robot_controller/install.log'
+[2.249s] Invoked command in '/home/lefos/ros2_Work_Space/src/my_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_robot_controller build --build-base /home/lefos/ros2_Work_Space/build/my_robot_controller/build install --record /home/lefos/ros2_Work_Space/build/my_robot_controller/install.log --single-version-externally-managed install_data

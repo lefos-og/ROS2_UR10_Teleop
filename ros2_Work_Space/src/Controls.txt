@@ -1,0 +1,61 @@
+PROJECT: UR10 ROS 2 Teleoperation (MoveIt Servo + PS4)
+HARDWARE: PS4 DualShock Controller
+SYSTEM: Linux / ROS 2 (Humble)
+
+OVERVIEW
+The system uses three separate Python nodes to map PS4 inputs to robot commands:
+1. Cartesian TCP Control (MoveIt Servo)
+2. Specific Joint Control (Base & Wrist)
+3. Gripper Control
+
+================================================================================
+1. CARTESIAN CONTROL (TCP)
+Node: ps4_servo_teleop.py
+Topic: /delta_twist_cmds (geometry_msgs/TwistStamped)
+Service: Switches MoveIt Servo to TWIST mode on startup.
+
+CONTROLS:
+[Linear Motion]
+  D-PAD Left/Right : Move TCP along Y axis
+  D-PAD Up/Down    : Move TCP along X axis
+  L1 Button        : Move TCP Up (+Z)
+  L2 Trigger       : Move TCP Down (-Z)
+
+[Rotational Motion]
+  Square   : Rotate around -X
+  Circle   : Rotate around +X
+  Cross (X): Rotate around -Y
+  Triangle : Rotate around +Y
+  R1 Button: Rotate around +Z (Yaw)
+  R2 Trigger: Rotate around -Z (Yaw)
+
+[System]
+  PS Button (Hold 2s): Sends SIGINT to parent launch (Global Shutdown)
+
+================================================================================
+2. JOINT CONTROL (Base & Wrist)
+Node: ps4_servo_rotations.py
+Topic: /joint_trajectory_controller/joint_trajectory
+Note: Direct joint manipulation via generated trajectory points.
+
+CONTROLS:
+  Left Stick X-Axis : Rotate Base Joint (shoulder_pan_joint)
+  Left Stick Y-Axis : Rotate Wrist 1 Joint (wrist_1_joint)
+
+================================================================================
+3. GRIPPER CONTROL
+Node: ps4_servo_gripper.py
+Topic: /joint_states (Directly publishes gripper finger positions)
+
+CONTROLS:
+  SHARE Button (Hold)   : Open Gripper (moves towards max limit)
+  OPTIONS Button (Hold) : Close Gripper (moves towards min limit)
+
+================================================================================
+TECHNICAL NOTES
+- Controller Driver: Uses 'pygame' library directly. Ensure SDL drivers are active.
+- Simultaneous Input: Cartesian and Joint nodes run in parallel. 
+- Configuration:
+    Linear Scale: 0.15 m/s
+    Rotational Scale: 0.5 rad/s
+    Update Rate: ~50Hz

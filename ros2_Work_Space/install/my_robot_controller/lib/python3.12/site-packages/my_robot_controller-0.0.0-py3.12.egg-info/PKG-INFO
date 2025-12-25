@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: my-robot-controller
+Version: 0.0.0
+Summary: UR10 teleop with PS4 controller and MoveIt Servo
+Maintainer: lefos
+Maintainer-email: 
+License: Apache License 2.0

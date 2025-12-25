@@ -1,0 +1,33 @@
+[1.192s] Invoking command in '/home/lefos/ros2_Work_Space/build/my_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lefos/ros2_Work_Space/build/my_robot_controller/build --no-deps symlink_data
+[1.648s] running develop
+[1.948s] running egg_info
+[1.949s] creating my_robot_controller.egg-info
+[1.976s] writing my_robot_controller.egg-info/PKG-INFO
+[1.976s] writing dependency_links to my_robot_controller.egg-info/dependency_links.txt
+[1.977s] writing entry points to my_robot_controller.egg-info/entry_points.txt
+[1.977s] writing requirements to my_robot_controller.egg-info/requires.txt
+[1.977s] writing top-level names to my_robot_controller.egg-info/top_level.txt
+[1.977s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[2.036s] reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[2.036s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[2.067s] running build_ext
+[2.067s] Creating /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages/my-robot-controller.egg-link (link to .)
+[2.067s] Installing ps4_joint_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.068s] Installing ps4_servo_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.068s] Installing ps4_teleop script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.068s] Installing ur10_bridge script to /home/lefos/ros2_Work_Space/install/my_robot_controller/lib/my_robot_controller
+[2.069s] 
+[2.069s] Installed /home/lefos/ros2_Work_Space/build/my_robot_controller
+[2.069s] running symlink_data
+[2.070s] creating /home/lefos/ros2_Work_Space/install/my_robot_controller/share/ament_index
+[2.070s] creating /home/lefos/ros2_Work_Space/install/my_robot_controller/share/ament_index/resource_index
+[2.070s] creating /home/lefos/ros2_Work_Space/install/my_robot_controller/share/ament_index/resource_index/packages
+[2.071s] symbolically linking /home/lefos/ros2_Work_Space/build/my_robot_controller/resource/my_robot_controller -> /home/lefos/ros2_Work_Space/install/my_robot_controller/share/ament_index/resource_index/packages
+[2.071s] symbolically linking /home/lefos/ros2_Work_Space/build/my_robot_controller/package.xml -> /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller
+[2.071s] creating /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/launch
+[2.071s] symbolically linking /home/lefos/ros2_Work_Space/build/my_robot_controller/launch/ur10_full_servo_teleop.launch.py -> /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/launch
+[2.071s] creating /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/config
+[2.071s] symbolically linking /home/lefos/ros2_Work_Space/build/my_robot_controller/config/ur10_servo.yaml -> /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/config
+[2.071s] creating /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/scripts
+[2.071s] symbolically linking /home/lefos/ros2_Work_Space/build/my_robot_controller/scripts/servo_sync.sh -> /home/lefos/ros2_Work_Space/install/my_robot_controller/share/my_robot_controller/scripts
+[2.123s] Invoked command in '/home/lefos/ros2_Work_Space/build/my_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lefos/ros2_Work_Space/build/my_robot_controller/build --no-deps symlink_data

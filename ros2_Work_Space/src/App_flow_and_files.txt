@@ -1,0 +1,107 @@
+PROJECT: UR10 ROS 2 Teleoperation (MoveIt Servo + PS4)
+HARDWARE: PS4 DualShock Controller
+SYSTEM: Linux / ROS 2 (Humble)
+HARDWARE: Fake UR10 (Simulation) -- (For now)
+
+SYSTEM ARCHITECTURE & DATA FLOW
+
+This document outlines the software components, the node graph, and the file structure of the delivery package.
+
+================================================================================
+1. MAIN LAUNCH ENTRY POINT
+================================================================================
+File: my_robot_controller/launch/ur10_full_servo_teleop.launch.py
+
+Description:
+Master launch file for the system startup sequence:
+1. Starts Fake Hardware Interface (ur10_control_fake).
+2. Loads Robot Model & SRDF (ur_moveit_config).
+3. Starts MoveIt Servo Node (Real-time cartesian control).
+4. Starts Custom PS4 Teleop Nodes (my_robot_controller).
+
+================================================================================
+2. COMPONENT BREAKDOWN
+================================================================================
+
+A. Fake Hardware & Control (ur10_control_fake)
+----------------------------------------------
+- Role: Simulates the physical robot.
+- Function: Runs the ros2_control resource manager and fake hardware interface.
+- I/O:
+    [IN]  /joint_trajectory_controller/joint_trajectory
+    [OUT] /joint_states (Simulated feedback)
+
+B. MoveIt Planning (ur_moveit_config)
+-------------------------------------
+- Role: Kinematics and Collision checking.
+- Function: Loads URDF/SRDF and starts the *move_group* node.
+- I/O: Provides the /robot_description parameter server used by other nodes.
+
+C. Real-Time Servo (moveit_servo)
+---------------------------------
+- Role: Cartesian to Joint velocity converter.
+- Node: *servo_node*
+- Function: Converts incoming Cartesian Twist messages into Joint Commands, handling singularities and collision avoidance.
+- I/O:
+    [IN]  /delta_twist_cmds (geometry_msgs/TwistStamped)
+    [OUT] Joint commands to ros2_control
+
+D. Custom Teleop Logic (my_robot_controller)
+--------------------------------------------
+- Role: User Interface (PS4 mapping).
+- Active Nodes:
+    1. ps4_servo_teleop: Maps inputs to Cartesian Velocity (Twist).
+    2. ps4_servo_rotations: Maps inputs to specific Joint Trajectories.
+    3. ps4_servo_gripper: Maps inputs to Gripper Joint States.
+
+================================================================================
+3. DATA FLOW PIPELINES
+================================================================================
+
+[Pipeline A] Cartesian Jogging (MoveIt Servo)
+---------------------------------------------
+1. User Input (PS4 D-Pad/Shapes)
+2. *ps4_servo_teleop* -> Publishes /delta_twist_cmds
+3. *servo_node* -> Computes Inverse Kinematics & Joint Velocities
+4. *ros2_control* -> Receives commands -> Updates Fake Hardware
+5. *joint_state_broadcaster* -> Publishes /joint_states (Feedback)
+
+
+
+[Pipeline B] Joint Micro-Adjustment
+-----------------------------------
+1. User Input (PS4 Left Stick)
+2. *ps4_servo_rotations* -> Reads current /joint_states
+3. *ps4_servo_rotations* -> Publishes /joint_trajectory_controller/joint_trajectory
+4. *ros2_control* -> Executes Trajectory directly
+
+[Pipeline C] Gripper Actuation
+------------------------------
+1. User Input (PS4 Share/Options)
+2. *ps4_servo_gripper* -> Publishes /joint_states (Gripper joints only)
+
+================================================================================
+4. FILE STRUCTURE
+================================================================================
+
+Package: my_robot_controller/
+
+├── launch/
+│   └── ur10_full_servo_teleop.launch.py   # Main startup script
+│
+├── config/
+│   └── ur10_servo.yaml                    # Tuning parameters for MoveIt Servo
+│
+├── my_robot_controller/ (Source Code)
+│   ├── ps4_servo_teleop.py                # Cartesian control logic
+│   ├── ps4_servo_rotations.py             # Joint control logic
+│   ├── ps4_servo_gripper.py               # Gripper logic
+│   └── ur10_go_home.py                    # Utility: Send robot to Home pose
+│
+├── scripts/
+│   └── servo_sync.sh                      # (Optional) Helper script
+│
+├── package.xml                            # Dependencies definition
+└── setup.py                               # Installation & Entry points configuration
+
+Note: Any files located in 'my_robot_controller/OLD/' are test scripts and should be ignored.

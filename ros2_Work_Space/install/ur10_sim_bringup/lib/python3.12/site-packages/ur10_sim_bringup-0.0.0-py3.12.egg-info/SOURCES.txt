@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/PKG-INFO
+../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/SOURCES.txt
+../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/dependency_links.txt
+../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/requires.txt
+../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/top_level.txt
+../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/zip-safe
+launch/ur10_fake.launch.py
+resource/ur10_sim_bringup
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+ur10_sim_bringup/__init__.py

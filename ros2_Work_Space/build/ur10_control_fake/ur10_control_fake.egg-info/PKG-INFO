@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: ur10-control-fake
+Version: 0.0.0
+Summary: Fake ros2_control system for UR10
+Maintainer: lefos
+Maintainer-email: lefos@todo.todo
+License: MIT

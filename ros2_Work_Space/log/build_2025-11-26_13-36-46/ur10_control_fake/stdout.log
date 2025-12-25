@@ -1,0 +1,29 @@
+running develop
+Removing /home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10-control-fake.egg-link (link to .)
+running egg_info
+writing ../../build/ur10_control_fake/ur10_control_fake.egg-info/PKG-INFO
+writing dependency_links to ../../build/ur10_control_fake/ur10_control_fake.egg-info/dependency_links.txt
+writing requirements to ../../build/ur10_control_fake/ur10_control_fake.egg-info/requires.txt
+writing top-level names to ../../build/ur10_control_fake/ur10_control_fake.egg-info/top_level.txt
+reading manifest file '../../build/ur10_control_fake/ur10_control_fake.egg-info/SOURCES.txt'
+writing manifest file '../../build/ur10_control_fake/ur10_control_fake.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lefos/ros2_Work_Space/build/ur10_control_fake/build
+creating /home/lefos/ros2_Work_Space/build/ur10_control_fake/build/lib
+creating /home/lefos/ros2_Work_Space/build/ur10_control_fake/build/lib/ur10_control_fake
+copying ur10_control_fake/__init__.py -> /home/lefos/ros2_Work_Space/build/ur10_control_fake/build/lib/ur10_control_fake
+running install
+running install_lib
+creating /home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake
+copying /home/lefos/ros2_Work_Space/build/ur10_control_fake/build/lib/ur10_control_fake/__init__.py -> /home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake
+byte-compiling /home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake/__init__.py to __init__.cpython-312.pyc
+running install_data
+copying resource/ur10_control_fake -> /home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ament_index/resource_index/packages
+copying package.xml -> /home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake
+copying launch/ur10_fake_control.launch.py -> /home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/launch
+copying config/ur10_ros_control.yaml -> /home/lefos/ros2_Work_Space/install/ur10_control_fake/share/ur10_control_fake/config
+running install_egg_info
+Copying ../../build/ur10_control_fake/ur10_control_fake.egg-info to /home/lefos/ros2_Work_Space/install/ur10_control_fake/lib/python3.12/site-packages/ur10_control_fake-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/lefos/ros2_Work_Space/build/ur10_control_fake/install.log'

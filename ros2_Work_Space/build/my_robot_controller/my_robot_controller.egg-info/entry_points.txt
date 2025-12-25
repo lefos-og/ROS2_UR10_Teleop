@@ -1,0 +1,6 @@
+[console_scripts]
+ps4_servo_gripper = my_robot_controller.ps4_servo_gripper:main
+ps4_servo_rotations = my_robot_controller.ps4_servo_rotations:main
+ps4_servo_teleop = my_robot_controller.ps4_servo_teleop:main
+ur10_bridge = my_robot_controller.ur10_bridge:main
+ur10_go_home = my_robot_controller.ur10_go_home:main

@@ -1,0 +1,32 @@
+[2.595s] Invoking command in '/home/lefos/ros2_Work_Space/build/ur10_sim_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build
+[3.129s] running develop
+[3.477s] Removing /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages/ur10-sim-bringup.egg-link (link to .)
+[3.559s] Invoked command in '/home/lefos/ros2_Work_Space/build/ur10_sim_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build
+[3.561s] Invoking command in '/home/lefos/ros2_Work_Space/src/ur10_sim_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_sim_bringup build --build-base /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build install --record /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/install.log --single-version-externally-managed install_data --force
+[3.982s] running egg_info
+[4.011s] writing ../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/PKG-INFO
+[4.012s] writing dependency_links to ../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/dependency_links.txt
+[4.012s] writing requirements to ../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/requires.txt
+[4.013s] writing top-level names to ../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/top_level.txt
+[4.069s] reading manifest file '../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/SOURCES.txt'
+[4.084s] writing manifest file '../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info/SOURCES.txt'
+[4.084s] running build
+[4.084s] running build_py
+[4.085s] creating /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build
+[4.085s] creating /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build/lib
+[4.085s] creating /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build/lib/ur10_sim_bringup
+[4.086s] copying ur10_sim_bringup/__init__.py -> /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build/lib/ur10_sim_bringup
+[4.086s] running install
+[4.093s] running install_lib
+[4.123s] creating /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages/ur10_sim_bringup
+[4.123s] copying /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build/lib/ur10_sim_bringup/__init__.py -> /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages/ur10_sim_bringup
+[4.124s] byte-compiling /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages/ur10_sim_bringup/__init__.py to __init__.cpython-312.pyc
+[4.125s] running install_data
+[4.125s] copying resource/ur10_sim_bringup -> /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ament_index/resource_index/packages
+[4.146s] copying package.xml -> /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup
+[4.148s] copying launch/ur10_fake.launch.py -> /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/share/ur10_sim_bringup/launch
+[4.149s] running install_egg_info
+[4.188s] Copying ../../build/ur10_sim_bringup/ur10_sim_bringup.egg-info to /home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages/ur10_sim_bringup-0.0.0-py3.12.egg-info
+[4.190s] running install_scripts
+[4.386s] writing list of installed files to '/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/install.log'
+[4.451s] Invoked command in '/home/lefos/ros2_Work_Space/src/ur10_sim_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lefos/ros2_Work_Space/build/ur10_sim_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lefos/ros2_Work_Space/install/ur10_sim_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur10_sim_bringup build --build-base /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/build install --record /home/lefos/ros2_Work_Space/build/ur10_sim_bringup/install.log --single-version-externally-managed install_data --force
